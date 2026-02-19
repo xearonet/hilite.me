@@ -72,7 +72,7 @@ def _luminance(hex_color):
     return 0.2126 * r + 0.7152 * g + 0.0722 * b
 
 def _line_number_color(bg_hex):
-    return '#000000' if _luminance(bg_hex) > 0.5 else '#f0f0f0'
+    return '#000000' if _luminance(bg_hex) > 0.3 else '#f0f0f0'
 
 def cmp(a, b):
     return (a > b) - (a < b) 
